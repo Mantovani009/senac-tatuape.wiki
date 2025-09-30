@@ -226,7 +226,6 @@ Memória: DDR4
 
 Preço aproximado: R$ 6.500,00
 
-Link: [TerabyteShop](https://www.terabyteshop.com.br/produto/18613/monte-seu-pc-gamer-plataforma-amd-ryzen-5000-full-custom?utm_source=chatgpt.com)
 
 🔹 PC Gamer Ryzen 7000
 
@@ -236,8 +235,6 @@ Memória: DDR5 (AM5)
 
 Preço aproximado: R$ 10.000,00
 
-Link: [TerabyteShop](https://www.terabyteshop.com.br/produto/22360/pc-gamer-plataforma-amd-ryzen-7000-ddr5-am5-full-custom?utm_source=chatgpt.com)
-
 🔹 PC Gamer Ryzen 9000
 
 Plataforma: AMD Ryzen 9000
@@ -245,8 +242,6 @@ Plataforma: AMD Ryzen 9000
 Memória: DDR5 (AM5)
 
 Preço aproximado: R$ 8.000,00
-
-Link: [TerabyteShop](https://www.terabyteshop.com.br/produto/31615/pc-gamer-plataforma-amd-ryzen-9000-ddr5-am5-full-custom?utm_source=chatgpt.com)
 
 📊 Comparativo de preços
 Plataforma	Memória	Preço aproximado
