@@ -135,60 +135,51 @@ A placa-mãe é essencial para o funcionamento do PC, pois conecta todos os comp
 
 <html>
 <body>
-<!--StartFragment--><h1 data-start="115" data-end="176">Projeto: Comparativo de PCs Gamer – Ryzen 5000, 7000 e 9000</h1>
-<p data-start="178" data-end="402">Este repositório apresenta um trabalho de hardware sobre montagem de PCs gamer utilizando diferentes plataformas da AMD (Ryzen 5000, 7000 e 9000).<br data-start="324" data-end="327">
+<!--StartFragment--><h1 data-start="92" data-end="153">Projeto: Comparativo de PCs Gamer – Ryzen 5000, 7000 e 9000</h1>
+<p data-start="155" data-end="379">Este repositório apresenta um trabalho de hardware sobre montagem de PCs gamer utilizando diferentes plataformas da AMD (Ryzen 5000, 7000 e 9000).<br data-start="301" data-end="304">
 Foram analisadas as configurações, valores e diferenças entre cada geração.</p>
-<hr data-start="404" data-end="407">
-<h2 data-start="409" data-end="439">💻 Configurações analisadas</h2>
-<h3 data-start="441" data-end="467">🔹 PC Gamer Ryzen 5000</h3>
-<ul data-start="468" data-end="683">
-<li data-start="468" data-end="500">
-<p data-start="470" data-end="500">Plataforma: <strong data-start="482" data-end="500">AMD Ryzen 5000</strong></p>
+<hr data-start="381" data-end="384">
+<h2 data-start="386" data-end="416">💻 Configurações analisadas</h2>
+<h3 data-start="418" data-end="444">🔹 PC Gamer Ryzen 5000</h3>
+<ul data-start="445" data-end="533">
+<li data-start="445" data-end="477">
+<p data-start="447" data-end="477">Plataforma: <strong data-start="459" data-end="477">AMD Ryzen 5000</strong></p>
 </li>
-<li data-start="501" data-end="518">
-<p data-start="503" data-end="518">Memória: DDR4</p>
+<li data-start="478" data-end="495">
+<p data-start="480" data-end="495">Memória: DDR4</p>
 </li>
-<li data-start="519" data-end="556">
-<p data-start="521" data-end="556">Preço aproximado: <strong data-start="539" data-end="554">R$ 6.500,00</strong></p>
-</li>
-<li data-start="557" data-end="683">
-<p data-start="559" data-end="683">Link: <a data-start="565" data-end="683" rel="noopener" target="_new" class="decorated-link" href="https://www.terabyteshop.com.br/produto/18613/monte-seu-pc-gamer-plataforma-amd-ryzen-5000-full-custom?utm_source=chatgpt.com">TerabyteShop<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
+<li data-start="496" data-end="533">
+<p data-start="498" data-end="533">Preço aproximado: <strong data-start="516" data-end="531">R$ 6.500,00</strong></p>
 </li>
 </ul>
-<hr data-start="685" data-end="688">
-<h3 data-start="690" data-end="716">🔹 PC Gamer Ryzen 7000</h3>
-<ul data-start="717" data-end="940">
-<li data-start="717" data-end="751">
-<p data-start="719" data-end="751">Plataforma: <strong data-start="731" data-end="749">AMD Ryzen 7000</strong></p>
+<hr data-start="535" data-end="538">
+<h3 data-start="540" data-end="566">🔹 PC Gamer Ryzen 7000</h3>
+<ul data-start="567" data-end="664">
+<li data-start="567" data-end="601">
+<p data-start="569" data-end="601">Plataforma: <strong data-start="581" data-end="599">AMD Ryzen 7000</strong></p>
 </li>
-<li data-start="752" data-end="775">
-<p data-start="754" data-end="775">Memória: DDR5 (AM5)</p>
+<li data-start="602" data-end="625">
+<p data-start="604" data-end="625">Memória: DDR5 (AM5)</p>
 </li>
-<li data-start="776" data-end="814">
-<p data-start="778" data-end="814">Preço aproximado: <strong data-start="796" data-end="812">R$ 10.000,00</strong></p>
-</li>
-<li data-start="815" data-end="940">
-<p data-start="817" data-end="940">Link: <a data-start="823" data-end="940" rel="noopener" target="_new" class="decorated-link" href="https://www.terabyteshop.com.br/produto/22360/pc-gamer-plataforma-amd-ryzen-7000-ddr5-am5-full-custom?utm_source=chatgpt.com">TerabyteShop<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
+<li data-start="626" data-end="664">
+<p data-start="628" data-end="664">Preço aproximado: <strong data-start="646" data-end="662">R$ 10.000,00</strong></p>
 </li>
 </ul>
-<hr data-start="942" data-end="945">
-<h3 data-start="947" data-end="973">🔹 PC Gamer Ryzen 9000</h3>
-<ul data-start="974" data-end="1196">
-<li data-start="974" data-end="1008">
-<p data-start="976" data-end="1008">Plataforma: <strong data-start="988" data-end="1006">AMD Ryzen 9000</strong></p>
+<hr data-start="666" data-end="669">
+<h3 data-start="671" data-end="697">🔹 PC Gamer Ryzen 9000</h3>
+<ul data-start="698" data-end="794">
+<li data-start="698" data-end="732">
+<p data-start="700" data-end="732">Plataforma: <strong data-start="712" data-end="730">AMD Ryzen 9000</strong></p>
 </li>
-<li data-start="1009" data-end="1032">
-<p data-start="1011" data-end="1032">Memória: DDR5 (AM5)</p>
+<li data-start="733" data-end="756">
+<p data-start="735" data-end="756">Memória: DDR5 (AM5)</p>
 </li>
-<li data-start="1033" data-end="1070">
-<p data-start="1035" data-end="1070">Preço aproximado: <strong data-start="1053" data-end="1068">R$ 8.000,00</strong></p>
-</li>
-<li data-start="1071" data-end="1196">
-<p data-start="1073" data-end="1196">Link: <a data-start="1079" data-end="1196" rel="noopener" target="_new" class="decorated-link" href="https://www.terabyteshop.com.br/produto/31615/pc-gamer-plataforma-amd-ryzen-9000-ddr5-am5-full-custom?utm_source=chatgpt.com">TerabyteShop<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
+<li data-start="757" data-end="794">
+<p data-start="759" data-end="794">Preço aproximado: <strong data-start="777" data-end="792">R$ 8.000,00</strong></p>
 </li>
 </ul>
-<hr data-start="1198" data-end="1201">
-<h2 data-start="1203" data-end="1230">📊 Comparativo de preços</h2>
+<hr data-start="796" data-end="799">
+<h2 data-start="801" data-end="828">📊 Comparativo de preços</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Plataforma | Memória | Preço aproximado
 -- | -- | --
@@ -197,61 +188,16 @@ Ryzen 7000 | DDR5 | R$ 10.000,00
 Ryzen 9000 | DDR5 | R$ 8.000,00
 
 </div></div>
-<hr data-start="1453" data-end="1456">
-<h2 data-start="1458" data-end="1475">📌 Observações</h2>
-<ul data-start="1476" data-end="1757">
-<li data-start="1476" data-end="1552">
-<p data-start="1478" data-end="1552">O <strong data-start="1480" data-end="1494">Ryzen 5000</strong> é a opção mais acessível, ainda competitiva para jogos.</p>
+<hr data-start="1051" data-end="1054">
+<h2 data-start="1056" data-end="1073">📌 Observações</h2>
+<ul data-start="1074" data-end="1355">
+<li data-start="1074" data-end="1150">
+<p data-start="1076" data-end="1150">O <strong data-start="1078" data-end="1092">Ryzen 5000</strong> é a opção mais acessível, ainda competitiva para jogos.</p>
 </li>
-<li data-start="1553" data-end="1662">
-<p data-start="1555" data-end="1662">O <strong data-start="1557" data-end="1571">Ryzen 7000</strong> oferece salto de desempenho, mas com custo mais elevado devido ao DDR5 e plataforma AM5.</p>
+<li data-start="1151" data-end="1260">
+<p data-start="1153" data-end="1260">O <strong data-start="1155" data-end="1169">Ryzen 7000</strong> oferece salto de desempenho, mas com custo mais elevado devido ao DDR5 e plataforma AM5.</p>
 </li>
-<li data-start="1663" data-end="1757">
-<p data-start="1665" data-end="1757">O <strong data-start="1667" data-end="1681">Ryzen 9000</strong> é mais recente, trazendo melhor custo-benefício em relação ao Ryzen 7000.</p>
-</li>
-</ul>
-<!--EndFragment-->
+<li data-start="1261" data-end="1355">
+<p data-start="1263" data-end="1355">O <strong data-start="1265" data-end="1279">Ryzen 9000</strong> é mais recente, trazendo melhor custo-benefício em relação ao Ryzen 7000</p></li></ul><!--EndFragment-->
 </body>
-</html>Projeto: Comparativo de PCs Gamer – Ryzen 5000, 7000 e 9000
-
-Este repositório apresenta um trabalho de hardware sobre montagem de PCs gamer utilizando diferentes plataformas da AMD (Ryzen 5000, 7000 e 9000).
-Foram analisadas as configurações, valores e diferenças entre cada geração.
-
-💻 Configurações analisadas
-🔹 PC Gamer Ryzen 5000
-
-Plataforma: AMD Ryzen 5000
-
-Memória: DDR4
-
-Preço aproximado: R$ 6.500,00
-
-
-🔹 PC Gamer Ryzen 7000
-
-Plataforma: AMD Ryzen 7000
-
-Memória: DDR5 (AM5)
-
-Preço aproximado: R$ 10.000,00
-
-🔹 PC Gamer Ryzen 9000
-
-Plataforma: AMD Ryzen 9000
-
-Memória: DDR5 (AM5)
-
-Preço aproximado: R$ 8.000,00
-
-📊 Comparativo de preços
-Plataforma	Memória	Preço aproximado
-Ryzen 5000	DDR4	R$ 6.500,00
-Ryzen 7000	DDR5	R$ 10.000,00
-Ryzen 9000	DDR5	R$ 8.000,00
-📌 Observações
-
-O Ryzen 5000 é a opção mais acessível, ainda competitiva para jogos.
-
-O Ryzen 7000 oferece salto de desempenho, mas com custo mais elevado devido ao DDR5 e plataforma AM5.
-
-O Ryzen 9000 é mais recente, trazendo melhor custo-benefício em relação ao Ryzen 7000.
+</html>
