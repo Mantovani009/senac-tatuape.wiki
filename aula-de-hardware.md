@@ -201,3 +201,57 @@ Ryzen 9000 | DDR5 | R$ 8.000,00
 <p data-start="1263" data-end="1355">O <strong data-start="1265" data-end="1279">Ryzen 9000</strong> é mais recente, trazendo melhor custo-benefício em relação ao Ryzen 7000</p></li></ul><!--EndFragment-->
 </body>
 </html>
+
+
+# ADATA ALEG-710-1TCS
+
+## Marca
+
+**ADATA**
+
+## Modelo
+
+**ALEG-710-1TCS**
+
+## Sobre SSDs
+
+Um **SSD (Solid State Drive)** é um dispositivo de armazenamento que utiliza memória flash para guardar dados, diferente dos HDs tradicionais que usam discos magnéticos.
+Vantagens dos SSDs incluem:
+
+* **Velocidade:** inicialização do sistema e carregamento de programas muito mais rápidos.
+* **Durabilidade:** sem partes móveis, maior resistência a impactos e vibrações.
+* **Eficiência energética:** consome menos energia que um HD.
+* **Silencioso:** operação quase sem ruído.
+
+O **ADATA ALEG-710-1TCS** é um SSD M.2 NVMe, compatível com PCIe Gen3 x4, oferecendo um ótimo equilíbrio entre desempenho, confiabilidade e custo. É ideal para uso em PCs de alto desempenho, estações de trabalho e laptops.
+
+## Especificações Técnicas
+
+* **Capacidade:** 1TB
+* **Fator de forma:** M.2 2280
+* **Flash NAND:** NAND 3D
+* **Controlador:** RTS5766DL
+* **Interface:** PCIe Gen3 x4
+* **Temperatura de operação:** 0°C - 70°C
+* **Temperatura de armazenamento:** -40°C - 85°C
+* **Resistência a choque:** 1500G/0,5ms
+* **MTBF:** 1.500.000 horas
+* **Terabytes escritos (TBW):** 520TB
+
+## Desempenho
+
+* **Leitura sequencial (máx.):** até 2400 MB/s
+* **Gravação sequencial (máx.):** até 1800 MB/s
+* **IOPS de leitura aleatória 4 KB (máx.):** até 200K
+* **IOPS de gravação aleatória 4 KB (máx.):** até 150K
+
+## Dimensões
+
+* **Com dissipador de calor:** 80 x 22 x 3.13 mm
+* **Sem dissipador de calor:** 80 x 22 x 2.15 mm
+
+## Observações
+
+* Ideal para **jogos, edição de vídeo e softwares pesados**.
+* Suporta **alta durabilidade e confiabilidade**, com 520 TBW.
+* Pode ser utilizado em **desktops e notebooks compatíveis com M.2 NVMe PCIe Gen3 x4**.
